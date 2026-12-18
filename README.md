@@ -1,25 +1,25 @@
 # Hypertext d20 SRD 3.5
 
-Cópia local do [Hypertext d20 SRD](https://www.d20srd.org/) apenas da edição 3.5.
+Local copy of the [Hypertext d20 SRD](https://www.d20srd.org/), 3.5 edition only.
 
-Este material está salvo no Git porque o site recentemente ficou fora do ar por quase um mês. A cópia no repositório permite consultar o SRD 3.5 mesmo quando o site original estiver indisponível.
+This material is stored in Git because the site recently went offline for almost a month. The repository copy keeps the 3.5 SRD available even when the original site is down.
 
-## Como usar
+## How to use
 
-1. Baixe ou clone este repositório.
-2. Abra `index.htm` no navegador.
+1. Download or clone this repository.
+2. Open `index.htm` in a browser.
 
-Não é necessário criar um servidor. Os links são relativos, então a pasta funciona em qualquer lugar: disco local, pendrive ou hospedagem em subpasta.
+No local server is required. Links are relative, so the folder works anywhere: a local disk, a USB drive, or a host subdirectory.
 
-## O que está incluído
+## What is included
 
-- Regras, índices, magias, talentos, monstros e demais páginas do SRD 3.5
-- CSS, imagens e scripts locais do site
+- Rules, indexes, spells, feats, monsters, and the other 3.5 SRD pages
+- Local CSS, images, and scripts from the site
 
-A busca do site original depende do Google e não funciona como busca local. Use os índices da página inicial.
+The original site search depends on Google and does not work as a local search. Use the indexes on the home page.
 
-Os geradores e ferramentas de mestre (`/fantasy/`, `/extras/`, `/d20/`) não fazem parte desta cópia e apontam para o site original.
+GM tools and generators (`/fantasy/`, `/extras/`, `/d20/`) are not part of this copy and point to the original site.
 
-## Licença
+## License
 
-O conteúdo Open Game deste documento é publicado sob a [Open Game License v1.0a](ogl.htm). O texto da licença está em `ogl.htm`.
+Open Game Content in this document is published under the [Open Game License v1.0a](ogl.htm). The license text is in `ogl.htm`.
